@@ -1,0 +1,88 @@
+
+  /* Hero Section */
+  .home {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 120px 10% 40px;
+    min-height: 100vh;
+    background: #000000;
+    color: #f3f4f6;
+    font-family: 'Inter', sans-serif;
+  }
+  
+  /* Intro Text */
+  .intro {
+    max-width: 55%;
+    animation: fadeIn 1s ease-in-out;
+  }
+  
+  .intro h1 {
+    font-size: 3.2rem;
+    margin-bottom: 15px;
+    line-height: 1.2;
+    font-weight: 800;
+    letter-spacing: -1px;
+  }
+  
+  .intro .highlight {
+    color: #cf3053; /* soft purple highlight */
+  }
+  
+  .intro h2 {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+    font-weight: 400;
+    color: #cbd5e1;
+  }
+  
+  .intro p {
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 35px;
+    color: #d1d5db;
+  }
+  
+  /* Buttons */
+  .buttons {
+    display: flex;
+    gap: 16px;
+  }
+  
+  .btn, .btn-outline {
+    padding: 12px 26px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .btn {
+    background: linear-gradient(135deg, #cf3053, #cf3053);
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(96,165,250,0.35);
+  }
+  
+  .btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(96,165,250,0.45);
+  }
+  
+  .btn-outline {
+    border: 2px solid #cf3053;
+    color: #cf3053;
+    background: transparent;
+  }
+  
+  .btn-outline:hover {
+    color: #cf3053;
+    color: #fff;
+  }
+  
+  /* Profile Picture */
+  .profile-pic img {
+    width: 275px;
+    height: 400px;
+  }
+  

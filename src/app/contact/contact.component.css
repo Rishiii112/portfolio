@@ -1,0 +1,107 @@
+.contact {
+  background: #111;
+  color: #f3f4f6;
+  padding: 20px 10%;
+  text-align: center;
+}
+
+
+.contact h2 {
+  font-size: 2.4rem;
+  margin-bottom: 15px;
+  color: #cf3053;
+}
+
+.contact p {
+  color: #d1d5db;
+  margin-bottom: 40px;
+}
+
+.contact-form {
+  max-width: 600px;
+  margin: 0 auto 20px; /* add bottom space for icons */
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 14px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #1a1a1a;
+  color: #fff;
+  font-size: 1rem;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #9ca3af;
+}
+
+.contact-form textarea {
+  resize: none;
+  height: 120px;
+}
+
+.contact-form button {
+  align-self: flex-start;
+  background: transparent;
+  border: 2px solid #cf3053;
+  color: #cf3053;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.contact-form button:hover {
+  background: #cf3053;
+  color: #fff;
+}
+
+.social-links {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center; /* center the icons */
+  gap: 20px;
+}
+
+.social-links a {
+  color: #cf3053;
+  font-size: 1.8rem;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.social-links a:hover {
+  color: #ffffff;
+  transform: scale(1.2); /* little zoom effect */
+}
+/* Divider line */
+.contact-divider {
+  margin: 40px auto 25px;
+  border: 0;
+  height: 1px;
+  background: #333; /* subtle line */
+  width: 60%;
+}
+
+/* Social icons */
+.social-links {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center; /* centers icons */
+  gap: 30px; /* equal spacing */
+}
+
+.social-links a {
+  color: #cf3053;
+  font-size: 1.8rem;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #ffffff; 
+  transform: scale(1.2);
+}
