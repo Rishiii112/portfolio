@@ -1,40 +1,86 @@
 .about {
-    background: #0a0a0a;
-    color: #f3f4f6;
-    padding: 100px 10%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-  }
-  
-  .about-container {
-    display: flex;
-    align-items: center;
-    gap: 50px;
-    max-width: 1200px;
-  }
-  
-  .about-text {
-    flex: 1;
-  }
-  
-  .about-text h2 {
-    font-size: 2.4rem;
-    margin-bottom: 20px;
-    color: #cf3053;
-  }
-  
-  .about-text p {
-    font-size: 1rem;
-    line-height: 1.7;
-    margin-bottom: 15px;
-    color: #d1d5db;
-  }
-  
-  .about-pic img {
-    width: 350px;
-    border-radius: 16px;
-    box-shadow: 0 6px 18px rgba(0,0,0,0.6);
-  }
-  
+  background: #0a0a0a;
+  color: #f3f4f6;
+  padding: 10px 10%; /* more breathing space */
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 70px;
+  max-width: 1300px;
+  margin: 0 auto 60px;
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text h2 {
+  font-size: 3rem; /* bigger */
+  margin-bottom: 25px;
+  color: #cf3053;
+}
+
+.about-text p {
+  font-size: 1.2rem; /* bigger text */
+  line-height: 1.9;
+  margin-bottom: 18px;
+  color: #d1d5db;
+}
+
+.about-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.about-pic img {
+  width: 350px; /* bigger image */
+  border-radius: 18px;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.65);
+}
+
+
+.skills-section {
+  text-align: center;
+  padding: 60px 10%; /* add padding for separation */
+  background: #1f1f1f; /* dark gray background */
+
+}
+
+.skills-section h3 {
+  font-size: 2.4rem;
+  margin-bottom: 35px;
+  color: #cf3053;
+}
+
+/* Skills Grid */
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.skill-card {
+  background: #1a1a1a; /* slightly lighter gray for contrast */
+  border: 1px solid #cf3053;
+  border-radius: 14px;
+  padding: 24px;
+  text-align: center;
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: #f3f4f6;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.45);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 18px rgba(207, 48, 83, 0.45);
+}
